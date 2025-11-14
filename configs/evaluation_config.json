@@ -1,0 +1,21 @@
+{
+  "sequence": "zurich_city_01_a",
+  "skip_download": false,
+  "slam_type": "fast_lio",
+  "use_lio_slam": true,
+  "align_trajectories": true,
+  "rpe_delta": 1.0,
+  "lidar_topic": "/velodyne_points",
+  "imu_topic": "/imu/data",
+  "gnss_topic": "/gps/fix",
+  "stop_on_error": true,
+  "event_camera": {
+    "resolution": [640, 480],
+    "frame_rate": 10
+  },
+  "evaluation": {
+    "metrics": ["ate", "rpe"],
+    "rpe_deltas": [0.5, 1.0, 2.0],
+    "visualization": true
+  }
+}

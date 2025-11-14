@@ -1,0 +1,61 @@
+# Data files
+data/raw/*
+data/processed/*
+data/gt_pose/*
+data/event_pose/*
+*.bag
+*.h5
+*.hdf5
+
+# Results
+results/plots/*
+results/metrics/*
+*.png
+*.jpg
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Keep directory structure
+!data/.gitkeep
+!results/plots/.gitkeep
+!results/metrics/.gitkeep
